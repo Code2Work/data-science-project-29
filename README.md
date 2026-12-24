@@ -79,7 +79,7 @@ Toplam **19 test**. Hepsi PASS olunca projen tamam.
 python tests/test_question.py
 ```
 
-Bu komut tüm testleri çalıştırır, **passed/total oranını otomatik Kaizu'ya gönderir** ve "✅ Skor gönderildi" yazar. `python watch.py` ve `pytest -v` skor **göndermez**, onları geliştirme sırasında kullan.
+Bu komut tüm testleri çalıştırır, **passed/total oranını otomatik Kaizu'ya gönderir** ve "✅ Skor gönderildi" yazar. `python watch.py` da her kayıtta testleri çalıştırıp skoru gönderir. `pytest -v` skor **göndermez**.
 
 ## 💡 İpuçları ve Beklenen Sayılar
 
